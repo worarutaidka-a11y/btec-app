@@ -1,0 +1,311 @@
+:root {
+  --bg: #f5f7fb;
+  --hero: #eff6ff;
+  --surface: #ffffff;
+  --text: #102a43;
+  --muted: #475569;
+  --accent: #2563eb;
+  --accent-soft: #dbeafe;
+  --radius: 24px;
+  --shadow: 0 20px 45px rgba(15, 23, 42, 0.08);
+}
+
+.pageShell {
+  min-height: 100vh;
+  background: var(--bg);
+  padding: 22px 18px 32px;
+  display: grid;
+  gap: 24px;
+  box-sizing: border-box;
+}
+
+.heroSection {
+  background: linear-gradient(180deg, #ffffff 0%, #eef4ff 100%);
+  border-radius: var(--radius);
+  padding: 24px;
+  box-shadow: var(--shadow);
+}
+
+.heroContent {
+  display: grid;
+  gap: 16px;
+}
+
+.eyebrow {
+  display: inline-flex;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.heroSection h1 {
+  margin: 0;
+  font-size: 30px;
+  line-height: 1.1;
+  color: var(--text);
+}
+
+.heroSection p {
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.8;
+  max-width: 720px;
+}
+
+.heroActions {
+  display: grid;
+  gap: 12px;
+}
+
+.button {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 48px;
+  padding: 0 18px;
+  border-radius: 14px;
+  font-size: 15px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.button:hover {
+  transform: translateY(-1px);
+}
+
+.buttonPrimary {
+  background: var(--accent);
+  color: #ffffff;
+  box-shadow: 0 12px 24px rgba(37, 99, 235, 0.18);
+}
+
+.buttonSecondary {
+  background: #ffffff;
+  color: var(--accent);
+  border: 1px solid rgba(37, 99, 235, 0.24);
+}
+
+.featureSection {
+  display: grid;
+  gap: 16px;
+}
+
+.featureCard {
+  background: var(--surface);
+  border-radius: var(--radius);
+  padding: 20px;
+  box-shadow: var(--shadow);
+}
+
+.featureCard h2 {
+  margin: 0 0 10px;
+  color: var(--text);
+  font-size: 18px;
+}
+
+.featureCard p {
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.processSection,
+.contactSection {
+  background: var(--surface);
+  border-radius: var(--radius);
+  padding: 22px;
+  box-shadow: var(--shadow);
+}
+
+.sectionHeading {
+  display: grid;
+  gap: 8px;
+}
+
+.sectionLabel {
+  margin: 0;
+  color: var(--accent);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.processSection h2,
+.contactSection h2 {
+  margin: 0;
+  color: var(--text);
+  font-size: 24px;
+  line-height: 1.2;
+}
+
+.processSection p,
+.contactSection p {
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.75;
+}
+
+.processGrid {
+  display: grid;
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.processStep {
+  background: var(--accent-soft);
+  border-radius: 18px;
+  padding: 18px;
+  border: 1px solid rgba(37, 99, 235, 0.12);
+}
+
+.stepNumber {
+  display: inline-flex;
+  width: 36px;
+  height: 36px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: var(--accent);
+  color: #ffffff;
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+
+.processStep h3 {
+  margin: 0 0 8px;
+  color: var(--text);
+  font-size: 18px;
+}
+
+.processStep p {
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.contactCard {
+  display: grid;
+  gap: 18px;
+}
+
+.contactCard h2 {
+  margin: 0;
+  color: var(--text);
+  font-size: 24px;
+}
+
+.contactCard p {
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.75;
+}
+
+@media (min-width: 720px) {
+  .pageShell {
+    padding: 30px 28px 36px;
+  }
+
+  .heroSection {
+    padding: 32px;
+  }
+
+  .heroActions {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .featureSection {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .processGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  .pageShell {
+    padding: 36px 36px 44px;
+  }
+
+  .heroContent {
+    gap: 22px;
+  }
+
+  .heroSection h1 {
+    font-size: 38px;
+  }
+
+  .processGrid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+.footerText {
+  margin: 0;
+  font-size: 14px;
+}
+
+@media (min-width: 720px) {
+  .container {
+    max-width: 1080px;
+    padding: 24px;
+  }
+
+  .hero {
+    grid-template-columns: minmax(0, 1.2fr) 0.8fr;
+    align-items: center;
+  }
+
+  .heroActions {
+    flex-direction: row;
+  }
+
+  .cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .steps {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .formRow {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  .container {
+    padding: 32px;
+  }
+
+  .header {
+    gap: 24px;
+  }
+
+  .title {
+    font-size: 28px;
+  }
+
+  .hero {
+    padding: 32px;
+  }
+
+  .services,
+  .process,
+  .book {
+    padding: 28px;
+  }
+
+  .card,
+  .steps article,
+  .heroCard {
+    padding: 22px;
+  }
+}
